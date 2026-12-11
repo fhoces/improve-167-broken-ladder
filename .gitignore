@@ -1,0 +1,9 @@
+*.csv
+*.parquet
+*.dta
+*.xlsx
+*.pdf
+*.zip
+__pycache__/
+results/
+tmp*/

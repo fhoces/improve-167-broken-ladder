@@ -1,0 +1,25 @@
+choice	options	chosen	why	paper_line
+Years in the estimation sample	2017-2019 and 2023-2025; all years 2017-2025	2017-2019 and 2023-2025 (switch --keep-2020-2022)	Table 1 note names the pre-period 2017-2019 and post-period 2023-2025; keeping 2020-2022 would count them as pre-period under Post = 1{year >= 2023}	1433; 530
+Regression weight	unit total over the sample; cell total	unit total (switch --weight cell)	Figure note says "weighted by unit totals"; Table E.2 note says only "weighted by total hires/postings"	1289; 3405
+Size measure in the weight (hires)	Revelio-weighted hires; raw count	weighted hires	sampling weights "are applied throughout"	401
+Size measure in the weight (postings)	all postings in the cell; reported postings; IPW sum	all postings (postings_n)	"weighted by total hires/postings"; postings without an experience field are still postings	3405
+Definition of a new hire	first position of a user at a firm; every position start	first position at a firm (switch --new-hire all)	Appendix C calls the data "new employer-employee matches"	2530; 2617
+Junior	seniority levels 1 and 2 of seven	1 and 2 (switch --junior-levels)	"combines the bottom two groups" of seven named levels; two figure notes say a six-level scale	399-402, 411; 1123, 2884
+GenAI index	Eloundou et al. columns (model or human rating; alpha, beta, gamma)	dv_rating_beta (switch --genai-col)	paper says "headline index" only; beta as the headline is as far as I know, not checked; column name of the public file as far as I know, not checked	423-425; 3750
+8-digit to 6-digit occupation (Eloundou)	unweighted mean; employment-weighted mean	unweighted mean	not stated; paper works at 6-digit O*NET-SOC	392-393
+WFH exposure input	occupation shares; classified postings	either (--wfh-shares or --wfh-postings); share = unweighted mean of the 0/1 flag over 2021-22 postings, four countries pooled	share of postings meeting the criterion in 2021-22, entire four-country sample; IPW not mentioned for this step	426-429
+Catch-all occupations	drop by missing Eloundou value; drop by a list	missing Eloundou value	"not used as they are unavailable in the Eloundou et al. (2024) data"	451-453
+Z-score	unweighted across occupations; weighted by hires	unweighted, SD with ddof 1	"z-score standardize both measures across occupations"; weighting not stated; same z for every country	430; 3407
+Occupation code level	6-digit SOC part of O*NET-SOC; 8-digit	6-digit	Section 4.1 and Table C.1 use 6-digit; one appendix note says "7-digit ONET"	391-393; 2614; 4536
+Minimum cell size	none; a floor	none (switch --min-cell)	no rule stated for Table E.2; a floor of 10 hires appears only in Table E.1	3408; 3232
+Singletons	drop iteratively; keep	drop iteratively	"after singleton-FE/NA filtering"	3408
+Two-way clustered variance	V_a + V_b - V_ab; small-sample factor G_min/(G_min-1) x (N-1)/(N-K) with K the slopes; none	that factor (switch --ssc none); a non-positive diagonal is flagged, not repaired	clustering stated, correction not stated; fixed effects are nested in the clusters so K counts slopes only	560-561; 3405
+Firm design clusters	firm and 2-digit occupation	firm (within country) and 2-digit occupation	Table E.2 note	3406-3407
+Firm design time effect	year (one country); country x year (pooled)	year within a country, country x year when pooled	Table E.2 note says Year FE; Section 5.1 says country x year	3406; 562
+Shift-share exposure	pre-period 6-digit mix of hires (postings) within the unit; re-standardised or not	2017-2019 mix, not re-standardised; units with no pre-period hire have no exposure and drop	Z_nb = sum_j s_pre_nb,j Z_j	549-551
+Postings outcome threshold	min years <= 3	min years <= 3 (switch --max-years)	"require three or fewer years of experience"	412-413
+3-digit occupation for IPW strata	first three digits of SOC (e.g. 15-1)	first three digits	"3-digit-occupation x year stratum"; coding not stated	2543-2544
+IPW probability	Poisson fit capped at 1; uncapped	capped at 1, floored at 1e-6	a Poisson fit of a 0/1 outcome can exceed 1; not stated	2545-2554
+IPW normalisation	per-stratum weights sum to the reported count	as stated	"normalised within stratum so that the per-stratum sum of weights equals the observed count"	2554-2555
+Seasonal adjustment	none	none	only Figure 1 is seasonally adjusted	1126-1127
+Weight and singleton filter	compute the unit-total weight before or after the singleton drop	before (a unit that loses a cell to the filter keeps its earlier total)	the order is not stated	3408

@@ -1,0 +1,16 @@
+1a estimator: coefficients equal WLS with dummies: passed
+1b estimator: one-way clustered errors equal statsmodels: passed
+1c estimator: two-way variance equals V_a + V_b - V_ab: passed
+1d estimator: VIF and condition number equal equations F.3 and F.4: passed
+1e Poisson with fixed effects equals GLM with dummies: passed
+2a scripts 01 to 04 finish on the made-up files: passed
+2b switches run (WFH from postings, cell weights, no correction, min cell, interaction): passed
+2c exposures: 48 occupations kept, group 25 and catch-alls dropped: passed
+2d exposures: z-scores have mean 0 and SD 1: passed
+2e hires: 2020 to 2022 dropped, one hire per user and firm, counts add up: passed
+2f hires: shares in percentage points between 0 and 100: passed
+2g postings: inverse-probability weights fitted in every stratum: passed
+3a headline (Panel A col. 1): both planted effects inside their 95 percent intervals: failed
+3b other columns (A 2, 5, 6, B 1, 2, 5, 6, pooled): planted effects inside 99.9 percent intervals: passed
+3c no non-positive two-way variance: passed
+3d headline over 20 further draws: coverage and no bias: passed
