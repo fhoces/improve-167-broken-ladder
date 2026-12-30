@@ -5,8 +5,8 @@
 | Study | The Broken Ladder: AI, Remote Work, and Early-Career Hiring |
 | Authors | Peter John Lambert and Yannick Schindler, 2026 |
 | Version used | CEP Discussion Paper 2193, June 2026 |
-| Census score before | 4 of 7: data private (Revelio and Lightcast); by the census rule that scores the more open of two outputs, the level rests on appendix Figure D.1(b), drawn from the public WFHmap.com series; the headline was at 3 of 7 |
-| Census score after | 4 of 7, unchanged; the headline goes from 3 to 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 3 of 6: data private (Revelio and Lightcast); by the census rule that scores the more open of two outputs, the level rests on appendix Figure D.1(b), drawn from the public WFHmap.com series; the headline was at 2 of 6 |
+| Census score after | 3 of 6, unchanged; the headline goes from 2 to 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 10 December 2026 |
 | Done by | Claude Opus 5.5 (search, plan and code), under the census project's improvement protocol |
 | Cost | 5.67 dollars at list prices (assessment 0.34, search, plan and code 5.33) |
@@ -16,8 +16,8 @@ The paper argues that much of the fall in junior hiring blamed on generative AI 
 headline regression (Table E.2, Panel A, column 1, US) the junior share of new hires falls 1.40 points per standard
 deviation of WFH exposure and 0.35 points per standard deviation of GenAI exposure, in the same regression. The authors
 published no code, and the hires and postings data are commercial. This repository adds Python code, written from the
-paper, that would produce Table E.2 from those data; the study's score stays at 4 of 7, and its headline moves from 3
-to 4 of 7, because code for it now exists.
+paper, that would produce Table E.2 from those data; the study's score stays at 3 of 6, and its headline moves from 3
+to 3 of 6, because code for it now exists.
 
 ## 2. What the authors published
 The paper only. Searched on 10 December 2026: GitHub (title and topic searches, Peter John Lambert's account, whose
